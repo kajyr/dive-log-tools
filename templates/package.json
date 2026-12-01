@@ -29,7 +29,7 @@
     "dotenv": "^18.0.4",
     "glob": "^13.0.6",
     "mclip": "^2.2.1",
-    "pdfkit": "^0.20.1",
+    "pdfkit": "^0.21.0",
     "ts-node": "^10.9.2"
   },
   "nodemonConfig": {
